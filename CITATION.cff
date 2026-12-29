@@ -24,6 +24,9 @@ identifiers:
   - type: doi
     value: "10.6084/m9.figshare.35510947"
     description: "Permanent Figshare open-data archival deposit (CC BY 4.0 / MIT)"
+  - type: url
+    value: "https://public.tableau.com/app/profile/nw.lofts/viz/NorthWestLoftBoardingandConversionCosts2026/Sheet1"
+    description: "Interactive 2026 North West England & North Wales Loft Cost Chart on Salesforce Tableau Public"
 license: "MIT"
 date-released: "2026-12-29"
 keywords:

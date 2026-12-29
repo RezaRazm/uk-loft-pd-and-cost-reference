@@ -8,6 +8,7 @@ Maintained by **Hand On Web Ltd** as an open data companion to [NW Lofts](https:
 
 
 - **Permanent Figshare DOI:** [10.6084/m9.figshare.35510947](https://doi.org/10.6084/m9.figshare.35510947)
+- **Interactive Tableau Public Cost Chart:** [North West England & North Wales Loft Costs 2026](https://public.tableau.com/app/profile/nw.lofts/viz/NorthWestLoftBoardingandConversionCosts2026/Sheet1)
 
 ## Included Open Datasets & Tools
 
