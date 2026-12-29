@@ -1,0 +1,39 @@
+{
+  "dataset": "nw-england-and-north-wales-loft-costs-2026",
+  "updated": "2026-12-29",
+  "currency": "GBP",
+  "region": "North West England & North Wales (Wirral, Cheshire, Warrington, Chester, Wrexham, Crewe, Northwich, Ellesmere Port, Flintshire, Tarporley)",
+  "sourceGuides": {
+    "loftBoarding": "https://nwlofts.co.uk/loft-boarding/",
+    "loftConversions": "https://nwlofts.co.uk/loft-conversions/",
+    "calculator": "https://nwlofts.co.uk/loft-cost-calculator/"
+  },
+  "loftBoardingAndLadders": [
+    { "item": "Raised loft boarding per m2 (loft legs / sub-frame over 270mm wool)", "lowGBP": 80, "highGBP": 100, "unit": "m2" },
+    { "item": "Starter raised storage deck (6 to 10 m2)", "lowGBP": 480, "highGBP": 1100, "duration": "0.5 day" },
+    { "item": "Standard semi-detached package (15 to 20 m2 + ladder + LED light)", "lowGBP": 1200, "highGBP": 2200, "duration": "1 day" },
+    { "item": "Large detached raised deck (30 to 40 m2)", "lowGBP": 2400, "highGBP": 3600, "duration": "1 to 2 days" },
+    { "item": "270mm mineral wool top-up", "lowGBP": 12, "highGBP": 20, "unit": "m2" },
+    { "item": "Aluminium 2 or 3-section sliding ladder (existing hatch)", "lowGBP": 250, "highGBP": 500, "duration": "2 to 3 hours" },
+    { "item": "Aluminium telescopic loft ladder", "lowGBP": 300, "highGBP": 600, "duration": "2 to 4 hours" },
+    { "item": "Timber folding ladder + insulated draught-sealed hatch kit", "lowGBP": 450, "highGBP": 950, "duration": "0.5 to 1 day" },
+    { "item": "Hatch widening (structural timber trimmers)", "lowGBP": 180, "highGBP": 350, "duration": "0.5 day" },
+    { "item": "Hatch relocation + plasterboard patching", "lowGBP": 700, "highGBP": 1000, "duration": "1 day" }
+  ],
+  "loftConversions": [
+    { "type": "Velux / Rooflight", "lowGBP": 18000, "highGBP": 30000, "weeks": "4 to 6", "minRidgeMetres": 2.2 },
+    { "type": "Rear Dormer", "lowGBP": 35000, "highGBP": 52000, "weeks": "6 to 8", "minRidgeMetres": 2.2 },
+    { "type": "Hip-to-Gable (+ Rear Dormer)", "lowGBP": 42000, "highGBP": 60000, "weeks": "7 to 10", "minRidgeMetres": 2.2 },
+    { "type": "L-Shaped Dormer (Victorian outrigger)", "lowGBP": 45000, "highGBP": 65000, "weeks": "8 to 10", "minRidgeMetres": 2.2 },
+    { "type": "Mansard roof rebuild", "lowGBP": 52000, "highGBP": 78000, "weeks": "10 to 14", "minRidgeMetres": 2.2 }
+  ],
+  "conversionExtrasAndFees": [
+    { "item": "En-suite shower room", "lowGBP": 3500, "highGBP": 8000 },
+    { "item": "Bespoke or winding staircase", "lowGBP": 2500, "highGBP": 5000 },
+    { "item": "Structural engineer calculations & steel drawings", "lowGBP": 500, "highGBP": 1200 },
+    { "item": "Building Control inspection fees", "lowGBP": 500, "highGBP": 900 },
+    { "item": "Party Wall etc. Act 1996 notices / surveyor (if contested)", "lowGBP": 500, "highGBP": 1500 },
+    { "item": "Lawful Development Certificate (England, from 8 Dec 2026)", "lowGBP": 287.5, "highGBP": 287.5 },
+    { "item": "Lawful Development Certificate (Wales)", "lowGBP": 292.5, "highGBP": 292.5 }
+  ]
+}

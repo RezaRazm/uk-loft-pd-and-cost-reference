@@ -1,0 +1,18 @@
+{
+  "dataset": "uk-loft-insulation-270mm-raised-boarding-spec",
+  "updated": "2026-12-29",
+  "sourceGuide": "https://nwlofts.co.uk/loft-boarding/",
+  "recommendedMineralWoolDepthMm": 270,
+  "typicalCeilingJoistDepthMm": 100,
+  "nplCompressionBenchmark": {
+    "uncompressed270mmRValue_m2K_per_W": 6.11,
+    "compressedTo100mmRValue_m2K_per_W": 3.09,
+    "thermalPerformanceLossPercent": 49.4,
+    "citation": "National Physical Laboratory (NPL) mineral wool compression testing"
+  },
+  "raisedSubframeRequirements": {
+    "clearAirflowGapAboveInsulationMm": "25 to 50",
+    "eavesVentilation": "Continuous soffit/eaves airflow path must remain unobstructed by insulation or storage boxes.",
+    "trussedRaftersPost1960": "Modern W-shaped trussed rafters must never be cut or notched; engineered raised leg or floating sub-frame systems distribute light domestic storage loads across multiple chords to preserve NHBC/LABC new-build warranties."
+  }
+}

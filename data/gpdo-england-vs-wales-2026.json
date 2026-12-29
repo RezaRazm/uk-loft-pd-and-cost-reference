@@ -1,0 +1,51 @@
+{
+  "dataset": "uk-loft-gpdo-england-vs-wales-2026",
+  "updated": "2026-12-29",
+  "license": "MIT",
+  "sourceGuide": "https://nwlofts.co.uk/planning-building-regs/",
+  "maintainer": "Hand On Web Ltd (NW Lofts)",
+  "jurisdictions": {
+    "england": {
+      "legislation": "The Town and Country Planning (General Permitted Development) (England) Order 2015, Schedule 2, Part 1, Class B & Class C",
+      "legislationUrl": "https://www.legislation.gov.uk/uksi/2015/596/schedule/2/part/1/crossheading/class-b-additions-etc-to-the-roof-of-a-dwellinghouse",
+      "volumeAllowanceCubicMetres": {
+        "terracedOrEndTerrace": 40,
+        "semiDetachedOrDetached": 50,
+        "flatOrMaisonette": 0
+      },
+      "minPracticalRidgeHeightMetres": 2.2,
+      "minEavesSetbackMetres": 0.2,
+      "conservationAreaClassBRule": "All Class B roof enlargements (rear dormers, L-shaped dormers, hip-to-gable extensions) are excluded from Permitted Development on Article 2(3) Conservation Area land under Class B.1(f). Full householder planning permission is required.",
+      "conservationAreaClassCRule": "Flush rooflights (Class C, projecting <=150mm from the roof slope) are not automatically excluded by Conservation Area designation alone, unless removed by a local Article 4 Direction.",
+      "householderPlanningFeeGBP": 575,
+      "proposedLdcFeeGBP": 287.5,
+      "feeEffectiveFrom": "2026-12-08",
+      "officialConstraintApi": "https://www.planning.data.gov.uk/docs"
+    },
+    "wales": {
+      "legislation": "Town and Country Planning (General Permitted Development) Order 1995 (Wales amendments), Part 1, Class B & Class C",
+      "volumeAllowanceCubicMetres": {
+        "terracedOrEndTerrace": 40,
+        "semiDetachedOrDetached": 50,
+        "flatOrMaisonette": 0
+      },
+      "minPracticalRidgeHeightMetres": 2.2,
+      "minEavesSetbackMetres": 0.2,
+      "sideExtensionHighwayExclusionMetres": 10.5,
+      "conservationAreaClassBRule": "Roof enlargements and dormers are completely excluded from Permitted Development inside Welsh Conservation Areas (including Wrexham and Flintshire). Full householder planning permission is required.",
+      "householderPlanningFeeGBP": 585,
+      "proposedLdcFeeGBP": 292.5,
+      "officialConstraintMap": "https://datamap.gov.wales/layers/inspire-wg:conservation_areas"
+    }
+  },
+  "volumeFormulas": {
+    "rearDormerBox": "width * depth * height / 2",
+    "hipToGablePyramid": "width * depth * height / 6"
+  },
+  "mandatoryBuildingRegulations": {
+    "Part A": "Structural safety — engineer calculations for RSJ steel beams and strengthened floor joists.",
+    "Part B": "Fire safety — protected escape route on 3-storey conversions (FD30 fire doors or engineered suppression), mains-interlinked smoke/heat alarms, egress windows where required.",
+    "Part K": "Stairs and guarding — compliant pitch, guarding (<100mm gaps), and headroom (typically 2.0m, reduced to 1.9m at outer stair edge in tight conversions).",
+    "Part L": "Conservation of fuel and power — rigid PIR rafter/dormer insulation meeting 2026 U-values and energy-rated glazing."
+  }
+}
