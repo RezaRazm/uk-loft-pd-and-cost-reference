@@ -6,6 +6,9 @@ Maintained by **Hand On Web Ltd** as an open data companion to [NW Lofts](https:
 
 ---
 
+
+- **Permanent Figshare DOI:** [10.6084/m9.figshare.35510947](https://doi.org/10.6084/m9.figshare.35510947)
+
 ## Included Open Datasets & Tools
 
 | File | Contents | Companion Guide |
