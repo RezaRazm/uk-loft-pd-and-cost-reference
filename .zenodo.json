@@ -1,0 +1,57 @@
+{
+  "title": "UK Loft Permitted Development, 270mm Insulation & 2026 North West Cost Reference",
+  "upload_type": "dataset",
+  "description": "Open-source (MIT) structured JSON datasets and zero-dependency Node.js CLI covering England vs Wales loft Permitted Development rules (GPDO 2015 Schedule 2 Part 1 Class B & C, Class B.1(f) Conservation Area exclusions, 40m3/50m3 volume allowances, Wales 10.5m side-highway rule, and December 2026 Lawful Development Certificate fees of £287.50 England / £292.50 Wales), 270mm raised loft boarding mineral wool compression benchmarks (NPL 6.11 to 3.09 m2K/W), and 2026 North West England & North Wales regional loft boarding and conversion cost tables. Maintained by Hand On Web Ltd as an open-data companion to NW Lofts (https://nwlofts.co.uk/).",
+  "creators": [
+    {
+      "name": "Razm, Reza",
+      "affiliation": "Hand On Web Ltd"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "keywords": [
+    "UK Permitted Development",
+    "GPDO 2015 Class B",
+    "loft conversion costs UK",
+    "loft boarding 270mm insulation",
+    "Conservation Area",
+    "Lawful Development Certificate",
+    "North West England",
+    "North Wales",
+    "building regulations"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://nwlofts.co.uk/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://nwlofts.co.uk/loft-cost-calculator/",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://nwlofts.co.uk/planning-building-regs/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://nwlofts.co.uk/loft-boarding/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://nwlofts.co.uk/loft-conversions/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote",
+      "scheme": "url"
+    }
+  ]
+}
