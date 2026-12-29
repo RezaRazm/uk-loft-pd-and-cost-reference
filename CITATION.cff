@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+title: "UK Loft Permitted Development, 270mm Insulation & 2026 North West Cost Reference"
+message: "If you cite or reuse these UK loft Permitted Development rules, 270mm insulation benchmarks, or 2026 North West regional cost tables, please cite this dataset as below."
+type: dataset
+authors:
+  - family-names: "Razm"
+    given-names: "Reza"
+    affiliation: "Hand On Web Ltd"
+abstract: >-
+  Open-source (MIT) structured JSON datasets and zero-dependency Node.js CLI
+  documenting England vs Wales loft Permitted Development rules (GPDO 2015
+  Schedule 2 Part 1 Class B & C, Class B.1(f) Conservation Area exclusions,
+  40m3/50m3 volume allowances, Wales 10.5m side-highway rule, and December 2026
+  S.I. 2026/1192 Lawful Development Certificate fees of £287.50 England /
+  £292.50 Wales), 270mm raised loft boarding mineral wool compression benchmarks
+  (NPL 6.11 to 3.09 m2K/W), and 2026 North West England & North Wales regional
+  cost tables. Maintained by Hand On Web Ltd as an open-data companion to NW
+  Lofts (an independent regional loft cost guide and homeowner quote-matching
+  hub, not a building contractor).
+url: "https://nwlofts.co.uk/"
+repository-code: "https://github.com/RezaRazm/uk-loft-pd-and-cost-reference"
+license: "MIT"
+date-released: "2026-12-29"
+keywords:
+  - "UK Permitted Development"
+  - "GPDO 2015 Class B"
+  - "loft conversion costs UK"
+  - "loft boarding 270mm insulation"
+  - "Conservation Area"
+  - "Lawful Development Certificate"
+  - "North West England"
+  - "North Wales"
+  - "Approved Document L"
+references:
+  - type: generic
+    title: "NW Lofts — 2026 North West Loft Boarding & Conversion Cost Guide"
+    authors:
+      - name: "Hand On Web Ltd"
+    url: "https://nwlofts.co.uk/"
+  - type: software
+    title: "NW Lofts Dual Loft Cost & UK Postcode Conservation Area Calculator"
+    authors:
+      - name: "Hand On Web Ltd"
+    url: "https://nwlofts.co.uk/loft-cost-calculator/"
+  - type: generic
+    title: "NW Lofts — 2026 England & Wales Loft Planning & Building Regulations Guide"
+    authors:
+      - name: "Hand On Web Ltd"
+    url: "https://nwlofts.co.uk/planning-building-regs/"
